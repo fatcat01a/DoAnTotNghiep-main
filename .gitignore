@@ -1,0 +1,37 @@
+# Python / Virtual Environment
+.venv/
+.venv_py311/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# PyInstaller Build Outputs
+build/
+dist/
+
+# Dataset (quá lớn cho Git, tải riêng qua link trong README)
+dataset/
+
+# Runtime User Data & Privacy
+violations/
+captures/
+exports/
+logs/
+settings.json
+
+# Android / Gradle Build Files
+android_app/.gradle/
+android_app/.idea/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+*.iml
+.idea/
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
